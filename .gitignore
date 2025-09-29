@@ -1,0 +1,6 @@
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore JetBrains IDE project settings (e.g., WebStorm, IntelliJ)
+.idea/
+
